@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:172554,100:0F766E&height=230&section=header&text=Ankit%20Nishad&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Backend%20Engineering%20%7C%20AI%20%26%20ML&descAlignY=55&descSize=17" width="100%" alt="Ankit Nishad"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:172554,100:0F766E&height=230&section=header&text=Ankit%20Nishad&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Backend%20Engineering%20%7C%20AI%20and%20ML&descAlignY=55&descSize=17" width="100%" alt="Ankit Nishad"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Full-Stack+Web+Applications;React+%7C+Node.js+%7C+TypeScript+%7C+PostgreSQL;Exploring+System+Design+and+Applied+AI;Building+Reliable+Backend+Systems;Open+to+Software+Engineering+Opportunities" alt="About Ankit"/>
 
