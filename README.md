@@ -32,7 +32,6 @@ I'm **Ankit Nishad**, a full-stack developer and final-year B.Tech Computer Scie
 
 I build end-to-end web applications that combine intuitive user interfaces, backend APIs, database systems and machine learning services.
 
-- 🔭 Currently building a **Smart Inventory & Supplier Network**.
 - 🌱 Deepening my knowledge of **TypeScript, System Design and Backend Engineering**.
 - ⚙️ Interested in API design, database architecture and distributed systems.
 - 🤖 Exploring AI integration and intelligent automation.
@@ -268,7 +267,7 @@ The backend validates sender and receiver accounts, checks available balances an
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ankitnish&bg_color=0D1117&color=94A3B8&line=38BDF8&point=22D3EE&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="GitHub contribution graph"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ankitnish&bg_color=0D1117&color=94A3B8&line=38BDF8&point=22D3EE&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="GitHub Contribution Graph"/>
 
 </div>
 
